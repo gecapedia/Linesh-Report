@@ -107,6 +107,70 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 @media(min-width:700px){.grid3{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}.sticky{left:auto;right:20px;bottom:20px;width:400px}footer{padding-bottom:42px}#toTop{bottom:24px}}
 @media(max-width:640px){.navlinks{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* --- Portfolio-inspired: centred headings, clean cards, theme --- */
+section h2{text-align:center}
+.sub{text-align:center;margin-left:auto;margin-right:auto}
+.hero{text-align:center}
+.hero .lead{margin-left:auto;margin-right:auto}
+.hero-cta{justify-content:center}
+.hero-grid{display:block;text-align:center}
+.doc{margin-left:auto;margin-right:auto;text-align:left}
+.type-caret{animation:caret 1s infinite;color:#fbbf24}
+.theme-wrap{position:relative}
+.theme-btn{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:rgba(255,255,255,.07);color:#fff;font-size:18px;cursor:pointer}
+.theme-menu{position:absolute;right:0;top:50px;background:#12122e;border:1px solid var(--line);border-radius:14px;padding:6px;min-width:150px;display:none;box-shadow:0 18px 40px rgba(0,0,0,.5);z-index:90}
+.theme-menu.open{display:block}
+.theme-menu button{display:block;width:100%;text-align:left;background:none;border:0;color:#fff;padding:10px 12px;border-radius:9px;cursor:pointer;font-weight:700}
+.theme-menu button:hover{background:rgba(255,255,255,.1)}
+/* project cards, portfolio style: thumbnail on top, tag pills, View Details */
+.proj-thumb{height:120px;border-radius:16px;display:grid;place-items:center;font-size:52px;margin:-6px -6px 14px;background:linear-gradient(135deg,#312e81,#7c3aed,#db2777)}
+.proj:nth-child(3n+2) .proj-thumb{background:linear-gradient(135deg,#0c4a6e,#2563eb,#06b6d4)}
+.proj:nth-child(3n+3) .proj-thumb{background:linear-gradient(135deg,#7c2d12,#ea580c,#f59e0b)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tags span{background:rgba(147,197,253,.16);color:#bfdbfe;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px}
+.proj-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+/* modal, portfolio dialog style */
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);z-index:150;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-backdrop.open{display:flex}
+.modal{background:#12122e;border:1px solid var(--line);border-radius:24px;max-width:560px;width:100%;max-height:88vh;overflow:auto;padding:0;animation:popIn .3s var(--ease)}
+.modal-body{padding:22px}
+.modal-close{position:sticky;top:12px;float:right;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(0,0,0,.4);color:#fff;font-size:18px;cursor:pointer;z-index:2}
+.modal-feats{margin:12px 0;padding-left:20px;color:var(--mut)}
+.modal-feats li{margin:6px 0}
+/* order section: info left, form right, like portfolio contact */
+.order-grid{display:grid;gap:16px}
+.order-info{display:grid;gap:12px;align-content:start}
+.order-info .card{padding:17px}
+@media(min-width:700px){.order-grid{grid-template-columns:.85fr 1.15fr}}
+/* --- Light theme (portfolio default look) --- */
+html[data-theme="light"] body{background:#edf2fd;color:#0f172a}
+html[data-theme="light"] header{background:rgba(255,255,255,.88)}
+html[data-theme="light"] .navlinks a{color:#475569}
+html[data-theme="light"] .navlinks a:hover{color:#0f172a}
+html[data-theme="light"] .logo{color:#0f172a}
+html[data-theme="light"] .lead,html[data-theme="light"] .sub,html[data-theme="light"] .card p,html[data-theme="light"] .step p,html[data-theme="light"] footer{color:#475569}
+html[data-theme="light"] .card,html[data-theme="light"] .glass,html[data-theme="light"] .preview,html[data-theme="light"] form,html[data-theme="light"] .step,html[data-theme="light"] .faq,html[data-theme="light"] .stat{background:#fff;border-color:#e2e8f0;color:#0f172a}
+html[data-theme="light"] .card h3,html[data-theme="light"] h2,html[data-theme="light"] .faq button,html[data-theme="light"] .stat b{color:#0f172a}
+html[data-theme="light"] input,html[data-theme="light"] select{background:#fff;color:#0f172a;border-color:#cbd5e1}
+html[data-theme="light"] select option{background:#fff;color:#0f172a}
+html[data-theme="light"] .btn-ghost{background:#fff;border-color:#cbd5e1;color:#0f172a}
+html[data-theme="light"] .theme-btn{background:#fff;color:#0f172a;border-color:#cbd5e1}
+html[data-theme="light"] .theme-menu{background:#fff}
+html[data-theme="light"] .theme-menu button{color:#0f172a}
+html[data-theme="light"] .theme-menu button:hover{background:#f1f5f9}
+html[data-theme="light"] .modal{background:#fff;color:#0f172a;border-color:#e2e8f0}
+html[data-theme="light"] .modal-close{background:rgba(255,255,255,.9);color:#0f172a}
+html[data-theme="light"] .modal-feats{color:#475569}
+html[data-theme="light"] .msgbox{background:#f8fafc;border-color:#cbd5e1;color:#0f172a}
+html[data-theme="light"] .bigcode{background:#f8fafc;color:#0f172a}
+html[data-theme="light"] .faq div{color:#475569}
+html[data-theme="light"] footer{background:#fff;border-color:#e2e8f0}
+html[data-theme="light"] footer a{color:#2563eb}
+html[data-theme="light"] .marquee{background:#fff;color:#1e3a8a}
+html[data-theme="light"] .sticky{background:rgba(255,255,255,.96)}
+html[data-theme="light"] .topbar{color:#fff}
+
 </style>
 <script type="application/ld+json">
 {
@@ -211,7 +275,7 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 <header><div class="nav">
 <a class="logo" href="#">Linesh<span>Reports</span></a>
 <nav class="navlinks"><a href="#services">Services</a><a href="#sample">Sample</a><a href="#projects">Projects</a><a href="#live">Live Projects</a><a href="#refer">Refer ₹50</a><a href="#team">Team</a><a href="#order">Order</a></nav>
-<a class="btn btn-primary btn-sm magnet" href="#order">Order Now →</a>
+<a class="btn btn-primary btn-sm magnet" href="#order">Order Now →</a><div class="theme-wrap"><button class="theme-btn" id="themeBtn" aria-label="Change theme">🌙</button><div class="theme-menu" id="themeMenu"><button data-theme-opt="dark">🌙 Dark</button><button data-theme-opt="light">☀️ Light</button><button data-theme-opt="system">💻 System</button></div></div>
 </div></header>
 
 <main>
@@ -250,9 +314,9 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 <h2 class="reveal">Everything you need, in one place</h2>
 <p class="sub reveal">Deadline near? Viva next week? We handle the boring formatting part, so you can focus on your project.</p>
 <div class="grid grid3">
-<article class="card reveal tilt"><div class="ico">📄</div><h3>Project Report</h3><p>Complete report for any project — cover, certificate, declaration, chapters, conclusion &amp; references.</p><b>From ₹200</b> • <a href="#order">Order →</a></article>
-<article class="card reveal tilt"><div class="ico">🎓</div><h3>Seminar Report</h3><p>Clean, well-structured seminar report in proper college format, ready to print and submit.</p><b>From ₹200</b> • <a href="#order">Order →</a></article>
-<article class="card reveal tilt"><div class="ico">🎨</div><h3>PPT Presentation</h3><p>Simple, clean slides that actually look good in viva — not walls of text. Tell us your topic on chat.</p><b>DM for price</b> • <a href="#order">Ask →</a></article>
+<article class="card reveal tilt"><div class="proj-thumb"><span>📄</span></div><h3>Project Report</h3><p>Complete report for any project — cover, certificate, declaration, chapters, conclusion &amp; references.</p><b>From ₹200</b> • <a href="#order">Order →</a></article>
+<article class="card reveal tilt"><div class="proj-thumb"><span>🎓</span></div><h3>Seminar Report</h3><p>Clean, well-structured seminar report in proper college format, ready to print and submit.</p><b>From ₹200</b> • <a href="#order">Order →</a></article>
+<article class="card reveal tilt"><div class="proj-thumb"><span>🎨</span></div><h3>PPT Presentation</h3><p>Simple, clean slides that actually look good in viva — not walls of text. Tell us your topic on chat.</p><b>DM for price</b> • <a href="#order">Ask →</a></article>
 <article class="card reveal tilt"><div class="ico">💻</div><h3>We Also Build Projects</h3><p>Need the project itself? We build management systems, attendance systems &amp; more — with report + PPT.</p><b>DM for quote</b> • <a href="#projects">See samples →</a></article>
 <article class="card reveal tilt"><div class="ico">⚡</div><h3>Urgent Delivery</h3><p>Last-minute submission? Choose urgent and we prioritise your work first.</p><b>₹500</b> • <a href="#order">Order urgent →</a></article>
 <article class="card reveal tilt"><div class="ico">💰</div><h3>Refer &amp; Earn ₹50</h3><p>Share your code with classmates. They get ₹50 off, you earn ₹50 per successful order.</p><b>₹50 / referral</b> • <a href="#refer">Get code →</a></article>
@@ -291,15 +355,15 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 <button class="tab on" onclick="filterProj('all',this)">All</button><button class="tab" onclick="filterProj('manage',this)">Management</button><button class="tab" onclick="filterProj('college',this)">College</button><button class="tab" onclick="filterProj('web',this)">Web Apps</button>
 </div>
 <div class="grid grid3" id="projGrid">
-<article class="card proj show manage college"><div class="ico">🏫</div><h3>College Management System</h3><p>Students, teachers, courses, fees &amp; notices — one dashboard for the whole college.</p><p><b>Best for:</b> Final-year project, mini project</p><button class="btn btn-ghost btn-sm" onclick="orderProj('College Management System')">Order this project →</button></article>
-<article class="card proj show manage college"><div class="ico">✅</div><h3>Attendance Management System</h3><p>Mark attendance fast, view daily/monthly reports, track defaulters in one click.</p><p><b>Best for:</b> Seminar + final-year demo</p><button class="btn btn-ghost btn-sm" onclick="orderProj('Attendance Management System')">Order this project →</button></article>
-<article class="card proj show manage web"><div class="ico">📚</div><h3>Library Management System</h3><p>Books, issue/return, members &amp; fines — a classic, viva-safe project.</p><p><b>Best for:</b> Beginners &amp; mini projects</p><button class="btn btn-ghost btn-sm" onclick="orderProj('Library Management System')">Order this project →</button></article>
-<article class="card proj show manage college"><div class="ico">🛏️</div><h3>Hostel Management System</h3><p>Rooms, allotment, mess &amp; complaints — built for hostel admin demos.</p><p><b>Best for:</b> Final-year project</p><button class="btn btn-ghost btn-sm" onclick="orderProj('Hostel Management System')">Order this project →</button></article>
-<article class="card proj show web college"><div class="ico">📝</div><h3>Online Examination System</h3><p>MCQ exams, timer, auto-result &amp; admin panel. Easy to demo in viva.</p><p><b>Best for:</b> Final-year project</p><button class="btn btn-ghost btn-sm" onclick="orderProj('Online Examination System')">Order this project →</button></article>
-<article class="card proj show web"><div class="ico">🛒</div><h3>E-Commerce / Billing System</h3><p>Products, cart, orders &amp; billing — a complete, impressive web project.</p><p><b>Best for:</b> Final-year project</p><button class="btn btn-ghost btn-sm" onclick="orderProj('E-Commerce / Billing System')">Order this project →</button></article>
-<article class="card proj show manage web"><div class="ico">🏥</div><h3>Hospital Management System</h3><p>Patients, doctors, appointments &amp; records in one clean system.</p><p><b>Best for:</b> Final-year project</p><button class="btn btn-ghost btn-sm" onclick="orderProj('Hospital Management System')">Order this project →</button></article>
-<article class="card proj show web college"><div class="ico">🎓</div><h3>Student Result System</h3><p>Enter marks, generate results &amp; report cards — simple and reliable.</p><p><b>Best for:</b> Mini project</p><button class="btn btn-ghost btn-sm" onclick="orderProj('Student Result System')">Order this project →</button></article>
-<article class="card proj show web"><div class="ico">💡</div><h3>Your Own Idea?</h3><p>Have a different topic? Send it on WhatsApp/Telegram and we’ll tell you honestly if we can build it, and for how much.</p><button class="btn btn-primary btn-sm" onclick="orderProj('Custom Project Idea')">Discuss my idea →</button></article>
+<article class="card proj show manage college"><div class="proj-thumb"><span>🏫</span></div><h3>College Management System</h3><div class="tags"><span>Management</span><span>College</span><span>Web</span></div><p>Students, teachers, courses, fees &amp; notices — one dashboard for the whole college.</p><p><b>Best for:</b> Final-year project, mini project</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('College Management System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('College Management System')">Order this project →</button></div></article>
+<article class="card proj show manage college"><div class="proj-thumb"><span>✅</span></div><h3>Attendance Management System</h3><div class="tags"><span>Management</span><span>College</span></div><p>Mark attendance fast, view daily/monthly reports, track defaulters in one click.</p><p><b>Best for:</b> Seminar + final-year demo</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('Attendance Management System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('Attendance Management System')">Order this project →</button></div></article>
+<article class="card proj show manage web"><div class="proj-thumb"><span>📚</span></div><h3>Library Management System</h3><div class="tags"><span>Management</span><span>Web</span></div><p>Books, issue/return, members &amp; fines — a classic, viva-safe project.</p><p><b>Best for:</b> Beginners &amp; mini projects</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('Library Management System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('Library Management System')">Order this project →</button></div></article>
+<article class="card proj show manage college"><div class="proj-thumb"><span>🛏️</span></div><h3>Hostel Management System</h3><div class="tags"><span>Management</span><span>College</span></div><p>Rooms, allotment, mess &amp; complaints — built for hostel admin demos.</p><p><b>Best for:</b> Final-year project</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('Hostel Management System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('Hostel Management System')">Order this project →</button></div></article>
+<article class="card proj show web college"><div class="proj-thumb"><span>📝</span></div><h3>Online Examination System</h3><div class="tags"><span>Web</span><span>College</span></div><p>MCQ exams, timer, auto-result &amp; admin panel. Easy to demo in viva.</p><p><b>Best for:</b> Final-year project</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('Online Examination System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('Online Examination System')">Order this project →</button></div></article>
+<article class="card proj show web"><div class="proj-thumb"><span>🛒</span></div><h3>E-Commerce / Billing System</h3><div class="tags"><span>Web</span></div><p>Products, cart, orders &amp; billing — a complete, impressive web project.</p><p><b>Best for:</b> Final-year project</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('E-Commerce / Billing System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('E-Commerce / Billing System')">Order this project →</button></div></article>
+<article class="card proj show manage web"><div class="proj-thumb"><span>🏥</span></div><h3>Hospital Management System</h3><div class="tags"><span>Management</span><span>Web</span></div><p>Patients, doctors, appointments &amp; records in one clean system.</p><p><b>Best for:</b> Final-year project</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('Hospital Management System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('Hospital Management System')">Order this project →</button></div></article>
+<article class="card proj show web college"><div class="proj-thumb"><span>🎓</span></div><h3>Student Result System</h3><div class="tags"><span>Web</span><span>College</span></div><p>Enter marks, generate results &amp; report cards — simple and reliable.</p><p><b>Best for:</b> Mini project</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('Student Result System')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('Student Result System')">Order this project →</button></div></article>
+<article class="card proj show web"><div class="proj-thumb"><span>💡</span></div><h3>Your Own Idea?</h3><div class="tags"><span>Custom</span></div><p>Have a different topic? Send it on WhatsApp/Telegram and we’ll tell you honestly if we can build it, and for how much.</p><p><b>Best for:</b>Any student project</p><div class="proj-actions"><button class="btn btn-primary btn-sm" onclick="openProj('Your Own Idea?')">&lt;/&gt; View Details</button><button class="btn btn-ghost btn-sm" onclick="orderProj('Custom Project Idea')">Discuss my idea →</button></div></article>
 </div></div></section>
 
 <section id="about"><div class="wrap">
@@ -368,6 +432,11 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 <section id="order"><div class="wrap">
 <h2 class="reveal">Order in 1 minute</h2>
 <p class="sub reveal">Fill this, tap WhatsApp or Telegram — your message is written for you. Nothing is saved on this site, it just opens your chat app.</p>
+<div class="order-grid"><div class="order-info">
+<div class="card"><b>💬 WhatsApp — Linesh</b><p>Main contact • Reports &amp; Projects<br><b>+91 91461 08615</b></p><a class="btn btn-green btn-sm" href="https://wa.me/919146108615?text=Hi%20Linesh!%20I%20want%20to%20order%20a%20report." target="_blank" rel="noopener">💬 Message Linesh</a></div>
+<div class="card"><b>💬 WhatsApp — Luffy / Gunjal</b><p>Team • Fast reply for urgent orders<br><b>+91 87676 57063 • +91 95793 64484</b></p><a class="btn btn-green btn-sm" href="https://wa.me/918767657063?text=Hi!%20I%20want%20to%20order%20a%20report." target="_blank" rel="noopener">💬 Message Luffy</a></div>
+<div class="card"><b>📲 Telegram</b><p>@Linesh_Report — DM your topic, college format and deadline.</p><a class="btn btn-primary btn-sm" href="https://t.me/Linesh_Report" target="_blank" rel="noopener">📲 Open Telegram</a></div>
+</div>
 <form id="orderForm" onsubmit="return false">
 <label>Your name</label><input id="fName" placeholder="e.g. Priya Sharma">
 <label>What do you need?</label>
@@ -385,7 +454,7 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 <a class="btn btn-primary" id="tgBtn" href="https://t.me/Linesh_Report" target="_blank" rel="noopener">📲 Open Telegram</a>
 <button class="btn btn-ghost" id="copyBtn">📋 Copy Message</button>
 </div><p style="color:var(--mut);font-size:13px" id="copyMsg"></p>
-</form></div></section>
+</form></div></div></section>
 
 <section id="faq"><div class="wrap">
 <h2 class="reveal">Questions students actually ask</h2>
@@ -400,6 +469,17 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 </div></section>
 </main>
 
+<div class="modal-backdrop" id="projModal" role="dialog" aria-modal="true">
+<div class="modal"><button class="modal-close" onclick="closeProj()" aria-label="Close">✕</button>
+<div class="proj-thumb" id="modalThumb" style="margin:0;border-radius:24px 24px 0 0;height:150px"><span id="modalIcon" style="font-size:64px"></span></div>
+<div class="modal-body"><h3 id="modalTitle" style="margin:0 0 8px;font-size:24px"></h3><div class="tags" id="modalTags"></div>
+<p id="modalDesc" style="color:var(--mut)"></p>
+<ul class="modal-feats" id="modalFeats"></ul>
+<p id="modalBest" style="color:var(--mut)"></p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+<button class="btn btn-primary" id="modalOrder">Order this project →</button>
+<a class="btn btn-ghost" href="https://drive.google.com/file/d/14CBMGeuOoTDATBPgredjHNzoa2fAdAR8/view?usp=sharing" target="_blank" rel="noopener">📄 View FREE Sample PDF</a>
+</div></div></div></div>
 <button id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
 <div class="sticky">
 <a href="https://wa.me/919146108615?text=Hi!%20I%20want%20a%20FREE%20sample." target="_blank" rel="noopener" style="background:#16a34a;color:#fff">💬 WhatsApp</a>
@@ -414,13 +494,41 @@ footer{background:#05050f;border-top:1px solid var(--line);padding:36px 0 115px;
 </div></footer>
 
 <script>
+
+/* Theme: dark default, light toggle, system option — portfolio style */
+(function(){const btn=document.getElementById('themeBtn'),menu=document.getElementById('themeMenu');
+function apply(mode){let eff=mode;if(mode==='system')eff=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.setAttribute('data-theme',eff);if(btn)btn.textContent=eff==='light'?'☀️':'🌙';}
+let saved='dark';try{saved=localStorage.getItem('linesh-theme')||'dark';}catch(e){}
+apply(saved);
+if(btn&&menu){btn.onclick=e=>{e.stopPropagation();menu.classList.toggle('open');};
+document.addEventListener('click',()=>menu.classList.remove('open'));
+menu.querySelectorAll('button').forEach(b=>b.onclick=()=>{try{localStorage.setItem('linesh-theme',b.dataset.themeOpt);}catch(e){}apply(b.dataset.themeOpt);menu.classList.remove('open');});}
+if(matchMedia)matchMedia('(prefers-color-scheme: light)').addEventListener('change',()=>{try{if((localStorage.getItem('linesh-theme')||'dark')==='system')apply('system');}catch(e){}});})();
+/* Project details modal — portfolio dialog style, every button works */
+const PROJECTS_DATA={"College Management System": {"icon": "🏫", "tags": ["Management", "College", "Web"], "feats": ["Students, teachers, courses and fees in one dashboard", "Notices and announcements in one place", "Report + PPT included, ready for viva"], "desc": "Students, teachers, courses, fees & notices — one dashboard for the whole college.", "best": "Final-year project, mini project"}, "Attendance Management System": {"icon": "✅", "tags": ["Management", "College"], "feats": ["Fast attendance marking", "Daily and monthly reports", "Defaulter tracking in one click"], "desc": "Mark attendance fast, view daily/monthly reports, track defaulters in one click.", "best": "Seminar + final-year demo"}, "Library Management System": {"icon": "📚", "tags": ["Management", "Web"], "feats": ["Book issue and return", "Members and fines", "Simple, classic, viva-safe demo"], "desc": "Books, issue/return, members & fines — a classic, viva-safe project.", "best": "Beginners &amp; mini projects"}, "Hostel Management System": {"icon": "🛏️", "tags": ["Management", "College"], "feats": ["Rooms and allotment", "Mess and complaints", "Clean hostel admin dashboard"], "desc": "Rooms, allotment, mess & complaints — built for hostel admin demos.", "best": "Final-year project"}, "Online Examination System": {"icon": "📝", "tags": ["Web", "College"], "feats": ["MCQ exams with a timer", "Auto-result generation", "Admin panel included"], "desc": "MCQ exams, timer, auto-result & admin panel. Easy to demo in viva.", "best": "Final-year project"}, "E-Commerce / Billing System": {"icon": "🛒", "tags": ["Web"], "feats": ["Products, cart and orders", "Billing built in", "A complete, impressive web project"], "desc": "Products, cart, orders & billing — a complete, impressive web project.", "best": "Final-year project"}, "Hospital Management System": {"icon": "🏥", "tags": ["Management", "Web"], "feats": ["Patients, doctors and appointments", "Records in one clean system", "Report + PPT included"], "desc": "Patients, doctors, appointments & records in one clean system.", "best": "Final-year project"}, "Student Result System": {"icon": "🎓", "tags": ["Web", "College"], "feats": ["Enter marks, generate results", "Report cards included", "Simple and reliable"], "desc": "Enter marks, generate results & report cards — simple and reliable.", "best": "Mini project"}, "Your Own Idea?": {"icon": "💡", "tags": ["Custom"], "feats": ["Send your topic on WhatsApp or Telegram", "An honest yes/no and a quote — no obligation", "Report + PPT bundle available"], "desc": "Have a different topic? Send it on WhatsApp/Telegram and we’ll tell you honestly if we can build it, and for how much.", "best": "Any student project"}};
+function openProj(name){const d=PROJECTS_DATA[name];if(!d)return;
+document.getElementById('modalIcon').textContent=d.icon;
+document.getElementById('modalTitle').textContent=name;
+document.getElementById('modalTags').innerHTML=d.tags.map(t=>'<span>'+t+'</span>').join('');
+document.getElementById('modalDesc').textContent=d.desc;
+document.getElementById('modalFeats').innerHTML=d.feats.map(f=>'<li>'+f+'</li>').join('');
+document.getElementById('modalBest').innerHTML='<b>Best for:</b> '+d.best;
+document.getElementById('modalOrder').onclick=()=>{closeProj();orderProj(name);};
+document.getElementById('projModal').classList.add('open');}
+function closeProj(){document.getElementById('projModal').classList.remove('open');}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='projModal')closeProj();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeProj();});
+
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const previews={cover:"<h3>📄 Cover Page</h3><p>Your project title, your name, college name, department &amp; year — clean, centred, print-ready. This is the first page your teacher sees, so we make it look proper.</p>",cert:"<h3>🎓 College Certificate</h3><p>Certificate page included in the report, in the standard college format, ready for signature/stamp as per your college’s process.</p>",index:"<h3>📑 Index / Contents</h3><p>Chapter list with page numbers: Introduction, System Study, Design, Implementation, Testing, Conclusion, References — auto-structured, easy to navigate.</p>",chapters:"<h3>📖 Chapters</h3><p>Introduction → Objectives → System Analysis → Design (diagrams/flow) → Implementation → Testing → Conclusion → Future Scope → References. Written for your topic, not copy-pasted generic text.</p>",ppt:"<h3>🎨 PPT Slides</h3><p>Title slide, problem, objectives, system design, screenshots/demo, results &amp; conclusion — short points, big readable text, viva-friendly.</p>"};
 const pv=document.getElementById('preview');pv.innerHTML=previews.cover;
 document.querySelectorAll('#tabs .tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs .tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');pv.innerHTML=previews[b.dataset.t];pv.classList.remove('anim');void pv.offsetWidth;pv.classList.add('anim');});
 function filterProj(cat,btn){document.querySelectorAll('.filters .tab').forEach(x=>x.classList.remove('on'));btn.classList.add('on');document.querySelectorAll('.proj').forEach(c=>{c.classList.toggle('show',cat==='all'||c.classList.contains(cat));});}
-const titles=["College Management System","Attendance Management System","Library Management System","Hostel Management System","Online Examination System"];let ti=0;
-setInterval(()=>{ti=(ti+1)%titles.length;const e1=document.getElementById('typeTitle'),e2=document.getElementById('rotTopic');if(e1)e1.textContent=titles[ti];if(e2){e2.style.opacity=0;setTimeout(()=>{e2.textContent=titles[ti];e2.style.opacity=1;},250);}},2600);
+const titles=["College Management System","Attendance Management System","Library Management System","Hostel Management System","Online Examination System"];let ti=0,ci=0,deleting=false;
+(function typeLoop(){const word=titles[ti],e2=document.getElementById('rotTopic');if(!e2)return;
+if(!deleting){ci++;e2.textContent=word.slice(0,ci);if(ci===word.length){deleting=true;const e1=document.getElementById('typeTitle');if(e1)e1.textContent=word;setTimeout(typeLoop,1600);return;}setTimeout(typeLoop,70);}
+else{ci--;e2.textContent=word.slice(0,ci);if(ci===0){deleting=false;ti=(ti+1)%titles.length;setTimeout(typeLoop,300);return;}setTimeout(typeLoop,30);}})();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach((e,i)=>{e.style.transitionDelay=((i%3)*90)+'ms';io.observe(e);});
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,target=+el.dataset.count;cio.unobserve(el);if(reduced){el.textContent=target;return;}const t0=performance.now();(function tick(t){const p=Math.min(1,(t-t0)/1200);el.textContent=Math.round(target*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);})(t0);}),{threshold:.5});
