@@ -201,6 +201,7 @@ body{padding-bottom:96px}
 .modal-body{padding:16px 22px}
 .sticky-mini a.sticky-wa{border-radius:50%!important;flex:none!important;padding:0!important}
 .modal-gif{width:100%;border-radius:14px;display:block;margin-bottom:6px;background:#000}
+.proj-thumb video{width:100%;height:100%;object-fit:cover;display:block;border-radius:22px 22px 0 0}
 </style>
 <script type="application/ld+json">
 {
@@ -595,6 +596,23 @@ document.getElementById('genCode').onclick=()=>{makeCode();document.getElementBy
 document.getElementById('copyRef').onclick=()=>{if(!myCode)makeCode();if(navigator.clipboard)navigator.clipboard.writeText(myCode);confetti();};
 document.getElementById('shareRef').onclick=()=>{if(!myCode)makeCode();const m=`📄 Project Report sirf ₹200 me! Mera referral code use karo aur ₹50 OFF pao.\n\nMy code: ${myCode}\nOrder: WhatsApp 9146108615 / Telegram @Linesh_Report\nCollege formatting + certificate included, ready to submit!`;window.open('https://wa.me/?text='+encodeURIComponent(m),'_blank');confetti();};
 const rc=document.getElementById('refCount');function calc(){const n=+rc.value;document.getElementById('refCountOut').textContent=n+' friend'+(n>1?'s':'');document.getElementById('earnOut').textContent='₹'+(n*50);document.getElementById('saveOut').textContent='₹'+(n*50);}rc.addEventListener('input',calc);calc();
+
+// Animated card covers: E-Commerce + Notes Sharing BOT play their looping preview right on the grid
+(function(){
+  var animated=['E-Commerce / Billing System','Notes Sharing BOT'];
+  animated.forEach(function(name){
+    var gif=PROJECTS_DATA[name]&&PROJECTS_DATA[name].gif;
+    if(!gif) return;
+    var cards=document.querySelectorAll('.card.proj');
+    for(var i=0;i<cards.length;i++){
+      var h3=cards[i].querySelector('h3');
+      if(h3&&h3.textContent.trim()===name){
+        var th=cards[i].querySelector('.proj-thumb');
+        if(th){th.classList.remove('cover');th.innerHTML='<video class="thumb-video" src="'+gif+'" autoplay loop muted playsinline></video>';}
+      }
+    }
+  });
+})();
 </script>
 </body>
 </html>
