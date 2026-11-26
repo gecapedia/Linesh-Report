@@ -1,0 +1,22 @@
+# Linesh Reports
+
+> Project Report, Seminar Report, PPT and full projects for students, by students.
+> A standard report costs ₹200, an urgent report costs ₹500. College formatting
+> and certificate included, ready to submit. Free sample PDF before ordering.
+> Refer & Earn ₹50. Contact on Telegram @Linesh_Report or WhatsApp +91 91461 08615.
+
+## Services
+
+- [Project Report](https://linesh-report.pages.dev/#services): complete report, ₹200, college formatting + certificate.
+- [Seminar Report](https://linesh-report.pages.dev/#services): clean seminar report in college format, ₹200.
+- [PPT Presentation](https://linesh-report.pages.dev/#services): viva-friendly slides, DM for price.
+- [Full Projects](https://linesh-report.pages.dev/#projects): College Management, Attendance, Library, Hostel, Exam, Billing systems, with report + PPT.
+
+## Live projects built by the team
+
+- [GECA Live — Campus Game](https://geca-live.pages.dev/): 2D live virtual campus for Govt. College of Engineering, Chhatrapati Sambhajinagar.
+- [Wish World — E-Greeting Cards](https://wishworld.pages.dev/): personalised e-greeting cards, 47 cards across 9 occasions.
+
+## Order
+
+- [Order in 1 minute](https://linesh-report.pages.dev/#order)
